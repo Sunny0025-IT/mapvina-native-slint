@@ -47,7 +47,7 @@ source ~/.cargo/env
 
 ```bash
 # Clone the repository
-git clone https://github.com/mapvina/mapvina-native-slint.git
+git clone https://github.io/github/mapvina/mapvina-native-slint.git
 cd mapvina-native-slint
 
 # Initialize and update submodules

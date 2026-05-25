@@ -78,7 +78,7 @@ TEST_F(CustomFileSourceTest, CannotRequestInvalidResource) {
 
 TEST_F(CustomFileSourceTest, RequestValidResource) {
     mbgl::Resource resource(mbgl::Resource::Kind::Source,
-                            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key");
+                            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key");
 
     bool callback_called = false;
     std::string response_data;
@@ -114,7 +114,7 @@ TEST_F(CustomFileSourceTest, RequestInvalidResource) {
 
 TEST_F(CustomFileSourceTest, CancelRequest) {
     mbgl::Resource resource(mbgl::Resource::Kind::Source,
-                            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key");
+                            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key");
 
     auto request = file_source->request(resource, [](mbgl::Response) {
         // This callback should not be called after cancellation
@@ -138,7 +138,7 @@ TEST_F(CustomFileSourceTest, MultipleSimultaneousRequests) {
     for (int i = 0; i < 3; ++i) {
         mbgl::Resource resource(
             mbgl::Resource::Kind::Source,
-            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key?id=" +
+            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key?id=" +
                 std::to_string(i));
 
         auto request = file_source->request(
@@ -216,7 +216,7 @@ TEST_F(CustomFileSourceTest, RequestCancellationMultiple) {
     for (int i = 0; i < 5; ++i) {
         mbgl::Resource resource(
             mbgl::Resource::Kind::Source,
-            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key?cancel=" +
+            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key?cancel=" +
                 std::to_string(i));
 
         auto request = file_source->request(resource, [](mbgl::Response) {
@@ -283,7 +283,7 @@ TEST_F(CustomFileSourceTest, RequestSequential) {
     for (int i = 0; i < 3; ++i) {
         mbgl::Resource resource(
             mbgl::Resource::Kind::Source,
-            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key?seq=" +
+            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key?seq=" +
                 std::to_string(i));
 
         auto request =

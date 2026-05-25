@@ -1,6 +1,6 @@
 # MapVina Native Slint - Rust Implementation
 
-A Rust-based interactive map viewer using [MapVina Native](https://github.com/mapvina/mapvina-native) for rendering and [Slint](https://slint.dev/) for the user interface.
+A Rust-based interactive map viewer using [MapVina Native](https://github.io/github/mapvina/mapvina-native) for rendering and [Slint](https://slint.dev/) for the user interface.
 
 ## Acknowledgments
 

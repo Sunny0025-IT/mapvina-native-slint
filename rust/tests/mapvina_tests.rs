@@ -30,7 +30,7 @@ fn test_size_edge_cases() {
 #[test]
 fn test_url_parsing() {
     // Test that valid URLs parse correctly
-    let valid_url = "https://maps.mapvina.com/styles/v1/streets.json?key=public_key";
+    let valid_url = "https://maps.mapvina.com/styles/v2/streets.json?key=public_key";
     let result = valid_url.parse::<String>();
     assert!(result.is_ok());
 
@@ -43,7 +43,7 @@ fn test_url_parsing() {
 fn test_style_urls() {
     // Test that all style URLs in the UI are valid strings
     let style_urls = vec![
-        "https://maps.mapvina.com/styles/v1/streets.json?key=public_key",
+        "https://maps.mapvina.com/styles/v2/streets.json?key=public_key",
         "https://tile.openstreetmap.jp/styles/osm-bright/style.json",
     ];
 

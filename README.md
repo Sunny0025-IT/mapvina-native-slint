@@ -1,6 +1,6 @@
 # MapVina Native + Slint Reference Implementation
 
-This repository is a working reference for using [MapVina Native](https://github.com/mapvina/mapvina-native) inside [Slint](https://slint.dev/) applications.
+This repository is a working reference for using [MapVina Native](https://github.io/github/mapvina/mapvina-native) inside [Slint](https://slint.dev/) applications.
 
 The important thing here is not packaging polish. The important thing is that the combination actually works today across desktop platforms, with a reusable Slint component surface in [`src/`](src/).
 
@@ -29,7 +29,7 @@ If you want something that works today, use the C++ path as the reference implem
 - The authoritative backend wiring lives in [`cpp/main.cpp`](cpp/main.cpp)
 - The demo shell lives in [`cpp/map_window.slint`](cpp/map_window.slint)
 
-The Rust demo exists to mirror the same Slint component contract, but it depends on [`mapvina-native-rs`](https://github.com/mapvina/mapvina-native-rs), which is currently only practical on Linux. Treat it as an experimental companion, not the primary integration path.
+The Rust demo exists to mirror the same Slint component contract, but it depends on [`mapvina-native-rs`](https://github.io/github/mapvina/mapvina-native-rs), which is currently only practical on Linux. Treat it as an experimental companion, not the primary integration path.
 
 ## Quick Start
 
@@ -42,7 +42,7 @@ Platform-specific build guides:
 Typical Linux build:
 
 ```bash
-git clone https://github.com/mapvina/mapvina-native-slint.git
+git clone https://github.io/github/mapvina/mapvina-native-slint.git
 cd mapvina-native-slint
 git submodule update --init --recursive
 
@@ -79,7 +79,7 @@ export component App inherits Window {
     preferred-height: 600px;
 
     map := MMapView {
-        style-url: "https://maps.mapvina.com/styles/v1/streets.json?key=public_key";
+        style-url: "https://maps.mapvina.com/styles/v2/streets.json?key=public_key";
         center-lat: 35.6895;
         center-lon: 139.6917;
         zoom: 10;

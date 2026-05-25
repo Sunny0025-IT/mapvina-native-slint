@@ -6,7 +6,7 @@ use std::num::NonZeroU32;
 use std::path::{Path, PathBuf};
 use std::rc::Rc;
 
-const DEFAULT_STYLE_URL: &str = "https://maps.mapvina.com/styles/v1/streets.json?key=public_key";
+const DEFAULT_STYLE_URL: &str = "https://maps.mapvina.com/styles/v2/streets.json?key=public_key";
 const MIN_ZOOM: f64 = 0.0;
 const MAX_ZOOM: f64 = 22.0;
 const MIN_PITCH: f64 = 0.0;

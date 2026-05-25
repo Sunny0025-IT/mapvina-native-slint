@@ -17,7 +17,7 @@ export component MapWindow inherits Window {
     changed map-size => { map-size-changed(); }
 
     property <[string]> style-urls: [
-        "https://maps.mapvina.com/styles/v1/streets.json?key=public_key",
+        "https://maps.mapvina.com/styles/v2/streets.json?key=public_key",
         "https://tile.openstreetmap.jp/styles/osm-bright/style.json",
     ];
 
@@ -71,7 +71,7 @@ export component MapWindow inherits Window {
             }
         }
         map := MMapView {
-            style-url: "https://maps.mapvina.com/styles/v1/streets.json?key=public_key";
+            style-url: "https://maps.mapvina.com/styles/v2/streets.json?key=public_key";
             center-lat: 0;
             center-lon: 0;
             zoom: 1;

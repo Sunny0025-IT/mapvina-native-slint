@@ -35,7 +35,7 @@ TEST_F(IntegrationTest, FileSourceCanHandleMapResources) {
 
     // Test various resources that a map would request
     mbgl::Resource style_resource(mbgl::Resource::Kind::Style,
-                                  "https://maps.mapvina.com/styles/v1/streets.json?key=public_key");
+                                  "https://maps.mapvina.com/styles/v2/streets.json?key=public_key");
     EXPECT_TRUE(file_source->canRequest(style_resource));
 
     mbgl::Resource tile_resource(
@@ -48,11 +48,11 @@ TEST_F(IntegrationTest, MapWithStyleAndFileSource) {
     // Test map initialization with style URL
     slint_map->initialize(800, 600);
     EXPECT_NO_THROW(
-        slint_map->setStyleUrl("https://maps.mapvina.com/styles/v1/streets.json?key=public_key"));
+        slint_map->setStyleUrl("https://maps.mapvina.com/styles/v2/streets.json?key=public_key"));
 
     // Verify file source can handle the style URL
     mbgl::Resource resource(mbgl::Resource::Kind::Style,
-                            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key");
+                            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key");
     EXPECT_TRUE(file_source->canRequest(resource));
 }
 
@@ -100,7 +100,7 @@ TEST_F(IntegrationTest, FileSourceRequestDuringMapRendering) {
 
     bool request_completed = false;
     mbgl::Resource resource(mbgl::Resource::Kind::Source,
-                            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key");
+                            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key");
 
     auto request = file_source->request(
         resource, [&request_completed](mbgl::Response response) {
@@ -183,7 +183,7 @@ TEST_F(IntegrationTest, MapRenderingWithFileSourceRequests) {
 
     // Start file source request
     mbgl::Resource resource(mbgl::Resource::Kind::Source,
-                            "https://maps.mapvina.com/styles/v1/streets.json?key=public_key");
+                            "https://maps.mapvina.com/styles/v2/streets.json?key=public_key");
     auto request =
         file_source->request(resource, [](mbgl::Response response) {});
 

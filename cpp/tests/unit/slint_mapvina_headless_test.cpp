@@ -148,7 +148,7 @@ TEST_F(SlintMapVinaTest, SetStyleUrl) {
     // Test setting style URL
     slint_map->initialize(800, 600);
     EXPECT_NO_THROW(
-        slint_map->setStyleUrl("https://maps.mapvina.com/styles/v1/streets.json?key=public_key"));
+        slint_map->setStyleUrl("https://maps.mapvina.com/styles/v2/streets.json?key=public_key"));
 }
 
 TEST_F(SlintMapVinaTest, FlyToLocation) {

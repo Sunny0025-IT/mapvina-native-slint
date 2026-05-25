@@ -100,7 +100,7 @@ void SlintMapVina::initialize(int w, int h) {
     })JSON";
     // Try remote MapVina demo style first; fall back to local JSON on error
     std::cout << "Loading remote MapVina style..." << std::endl;
-    map->getStyle().loadURL("https://maps.mapvina.com/styles/v1/streets.json?key=public_key");
+    map->getStyle().loadURL("https://maps.mapvina.com/styles/v2/streets.json?key=public_key");
 
     // Set initial display position (around Tokyo)
     // std::cout << "Setting initial map position..." << std::endl;

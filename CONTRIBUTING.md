@@ -4,7 +4,7 @@ We welcome contributions to MapVina Native Slint! Here are some guidelines to fo
 
 ## Getting Started
 
-- If you have a feature request or a bug to report, please [open an issue](https://github.com/mapvina/mapvina-native-slint/issues/new).
+- If you have a feature request or a bug to report, please [open an issue](https://github.io/github/mapvina/mapvina-native-slint/issues/new).
 - For discussions and questions, join us on the [#mapvina-native](https://osmus.slack.com/archives/C01G4G39862) channel on OSM-US Slack.
 
 ## Contribution Workflow

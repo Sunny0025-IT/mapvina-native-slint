@@ -56,7 +56,7 @@ This guide walks you through building the canonical C++ reference application fo
 ## 2) Clone the repository
 
 ```bat
-git clone https://github.com/mapvina/mapvina-native-slint.git
+git clone https://github.io/github/mapvina/mapvina-native-slint.git
 cd mapvina-native-slint
 git submodule update --init --recursive
 ```
